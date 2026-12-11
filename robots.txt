@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ospgamer.github.io/ospgamer-website/sitemap.xml
